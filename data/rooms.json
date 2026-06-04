@@ -1,0 +1,23 @@
+[
+    {
+        "id": "P03",
+        "name": "Room 3",
+        "rows": 7,
+        "seatsPerRow": 10,
+        "type": "IMAX"
+    },
+    {
+        "id": "P02",
+        "name": "Room 2",
+        "rows": 6,
+        "seatsPerRow": 10,
+        "type": "Standard"
+    },
+    {
+        "id": "P01",
+        "name": "Room 1",
+        "rows": 5,
+        "seatsPerRow": 8,
+        "type": "VIP"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "basePrice": 100000.0,
+        "bookedSeats": [
+            "A1",
+            "A2",
+            "A3",
+            "A4",
+            "A5"
+        ],
+        "date": "2026-05-26",
+        "id": "S006",
+        "movieId": "M001",
+        "roomId": "P03",
+        "startTime": "21:00"
+    },
+    {
+        "basePrice": 90000.0,
+        "bookedSeats": [
+            "E1",
+            "E2",
+            "E3"
+        ],
+        "date": "2026-05-26",
+        "id": "S005",
+        "movieId": "M005",
+        "roomId": "P01",
+        "startTime": "18:30"
+    },
+    {
+        "basePrice": 95000.0,
+        "bookedSeats": [
+            "D1",
+            "D2",
+            "D3"
+        ],
+        "date": "2026-05-26",
+        "id": "S004",
+        "movieId": "M004",
+        "roomId": "P02",
+        "startTime": "19:00"
+    },
+    {
+        "basePrice": 85000.0,
+        "bookedSeats": [
+            "C1",
+            "C2",
+            "C3"
+        ],
+        "date": "2026-05-25",
+        "id": "S003",
+        "movieId": "M003",
+        "roomId": "P03",
+        "startTime": "20:00"
+    },
+    {
+        "basePrice": 70000.0,
+        "bookedSeats": [
+            "B1",
+            "B2",
+            "B3"
+        ],
+        "date": "2026-05-25",
+        "id": "S002",
+        "movieId": "M002",
+        "roomId": "P02",
+        "startTime": "18:00"
+    },
+    {
+        "basePrice": 90000.0,
+        "bookedSeats": [
+            "A1",
+            "A2",
+            "A3"
+        ],
+        "date": "2026-05-25",
+        "id": "S001",
+        "movieId": "M001",
+        "roomId": "P01",
+        "startTime": "19:30"
+    }
+]

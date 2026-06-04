@@ -1,0 +1,182 @@
+[
+    {
+        "customerId": "C001",
+        "discountCode": "GOLD",
+        "finalPrice": 93500.0,
+        "id": "T0001",
+        "seatCode": "A1",
+        "showtimeId": "S001",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C002",
+        "discountCode": "SALE10",
+        "finalPrice": 82800.0,
+        "id": "T0002",
+        "seatCode": "A2",
+        "showtimeId": "S001",
+        "ticketType": "Student"
+    },
+    {
+        "customerId": "C004",
+        "discountCode": "",
+        "finalPrice": 110000.0,
+        "id": "T0003",
+        "seatCode": "A3",
+        "showtimeId": "S001",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C003",
+        "discountCode": "",
+        "finalPrice": 49000.0,
+        "id": "T0004",
+        "seatCode": "B1",
+        "showtimeId": "S002",
+        "ticketType": "Child"
+    },
+    {
+        "customerId": "C005",
+        "discountCode": "FIX20K",
+        "finalPrice": 50000.0,
+        "id": "T0005",
+        "seatCode": "B2",
+        "showtimeId": "S002",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C006",
+        "discountCode": "",
+        "finalPrice": 70000.0,
+        "id": "T0006",
+        "seatCode": "B3",
+        "showtimeId": "S002",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C001",
+        "discountCode": "SALE10",
+        "finalPrice": 112500.0,
+        "id": "T0007",
+        "seatCode": "C1",
+        "showtimeId": "S003",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C007",
+        "discountCode": "",
+        "finalPrice": 108000.0,
+        "id": "T0008",
+        "seatCode": "C2",
+        "showtimeId": "S003",
+        "ticketType": "Student"
+    },
+    {
+        "customerId": "C008",
+        "discountCode": "GOLD",
+        "finalPrice": 106250.0,
+        "id": "T0009",
+        "seatCode": "C3",
+        "showtimeId": "S003",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C005",
+        "discountCode": "",
+        "finalPrice": 95000.0,
+        "id": "T0010",
+        "seatCode": "D1",
+        "showtimeId": "S004",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C006",
+        "discountCode": "SALE10",
+        "finalPrice": 85500.0,
+        "id": "T0011",
+        "seatCode": "D2",
+        "showtimeId": "S004",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C010",
+        "discountCode": "FIX20K",
+        "finalPrice": 75000.0,
+        "id": "T0012",
+        "seatCode": "D3",
+        "showtimeId": "S004",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C001",
+        "discountCode": "GOLD",
+        "finalPrice": 93500.0,
+        "id": "T0013",
+        "seatCode": "E1",
+        "showtimeId": "S005",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C002",
+        "discountCode": "",
+        "finalPrice": 92000.0,
+        "id": "T0014",
+        "seatCode": "E2",
+        "showtimeId": "S005",
+        "ticketType": "Student"
+    },
+    {
+        "customerId": "C004",
+        "discountCode": "SALE10",
+        "finalPrice": 99000.0,
+        "id": "T0015",
+        "seatCode": "E3",
+        "showtimeId": "S005",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C005",
+        "discountCode": "",
+        "finalPrice": 140000.0,
+        "id": "T0016",
+        "seatCode": "A1",
+        "showtimeId": "S006",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C006",
+        "discountCode": "FIX20K",
+        "finalPrice": 120000.0,
+        "id": "T0017",
+        "seatCode": "A2",
+        "showtimeId": "S006",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C007",
+        "discountCode": "",
+        "finalPrice": 120000.0,
+        "id": "T0018",
+        "seatCode": "A3",
+        "showtimeId": "S006",
+        "ticketType": "Student"
+    },
+    {
+        "customerId": "C008",
+        "discountCode": "GOLD",
+        "finalPrice": 119000.0,
+        "id": "T0019",
+        "seatCode": "A4",
+        "showtimeId": "S006",
+        "ticketType": "Adult"
+    },
+    {
+        "customerId": "C010",
+        "discountCode": "SALE10",
+        "finalPrice": 126000.0,
+        "id": "T0020",
+        "seatCode": "A5",
+        "showtimeId": "S006",
+        "ticketType": "Adult"
+    }
+]

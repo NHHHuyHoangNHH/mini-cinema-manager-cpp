@@ -1,0 +1,42 @@
+[
+    {
+        "ageRestriction": 13,
+        "durationMinutes": 143,
+        "genre": "Action",
+        "id": "M005",
+        "status": "Showing",
+        "title": "Avengers"
+    },
+    {
+        "ageRestriction": 16,
+        "durationMinutes": 180,
+        "genre": "Drama",
+        "id": "M004",
+        "status": "Showing",
+        "title": "Oppenheimer"
+    },
+    {
+        "ageRestriction": 0,
+        "durationMinutes": 96,
+        "genre": "Animation",
+        "id": "M002",
+        "status": "Showing",
+        "title": "Inside Out 2"
+    },
+    {
+        "ageRestriction": 13,
+        "durationMinutes": 110,
+        "genre": "Detective",
+        "id": "M003",
+        "status": "Showing",
+        "title": "Conan Movie"
+    },
+    {
+        "ageRestriction": 13,
+        "durationMinutes": 166,
+        "genre": "Sci-fi",
+        "id": "M001",
+        "status": "Showing",
+        "title": "Dune 2"
+    }
+]

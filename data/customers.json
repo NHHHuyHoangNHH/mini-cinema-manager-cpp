@@ -1,0 +1,72 @@
+[
+    {
+        "age": 16,
+        "fullName": "Vu Van I",
+        "id": "C009",
+        "memberLevel": "Silver",
+        "phone": "0900000009"
+    },
+    {
+        "age": 21,
+        "fullName": "Dang Thi H",
+        "id": "C008",
+        "memberLevel": "Gold",
+        "phone": "0900000008"
+    },
+    {
+        "age": 28,
+        "fullName": "Ngo Thi K",
+        "id": "C010",
+        "memberLevel": "Regular",
+        "phone": "0900000010"
+    },
+    {
+        "age": 18,
+        "fullName": "Bui Van G",
+        "id": "C007",
+        "memberLevel": "Regular",
+        "phone": "0900000007"
+    },
+    {
+        "age": 30,
+        "fullName": "Do Thi F",
+        "id": "C006",
+        "memberLevel": "Silver",
+        "phone": "0900000006"
+    },
+    {
+        "age": 22,
+        "fullName": "Nguyen Van A",
+        "id": "C001",
+        "memberLevel": "Gold",
+        "phone": "0900000001"
+    },
+    {
+        "age": 19,
+        "fullName": "Pham Thi D",
+        "id": "C004",
+        "memberLevel": "Gold",
+        "phone": "0900000004"
+    },
+    {
+        "age": 17,
+        "fullName": "Tran Thi B",
+        "id": "C002",
+        "memberLevel": "Silver",
+        "phone": "0900000002"
+    },
+    {
+        "age": 25,
+        "fullName": "Hoang Van E",
+        "id": "C005",
+        "memberLevel": "Regular",
+        "phone": "0900000005"
+    },
+    {
+        "age": 12,
+        "fullName": "Le Van C",
+        "id": "C003",
+        "memberLevel": "Regular",
+        "phone": "0900000003"
+    }
+]
